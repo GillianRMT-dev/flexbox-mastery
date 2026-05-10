@@ -3,12 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lavishly+Yours&display=swap"
+      rel="stylesheet"
+    />
     <title>Document</title>
   </head>
   <body>
     <header>
       <nav>
-        <div class="logo"></div>
+        <div class="logo">Pride & Prejudice</div>
         <ul>
           <li><a href="#">Home</a></li>
           <li><a href="#">About</a></li>
@@ -23,57 +30,101 @@
         <h1>Welcome to My Site!</h1>
         <p class="dive-in">Dive into Regency Romance!</p>
         <button class="get-started">Get Started</button>
-        <button class="learn-more">Learn More</button>
       </article>
       <article class="explore">
         <h2>Explore the World of Austen</h2>
-        <section class="card events-card">
-          <div class="card-image"></div>
-          <div class="card-body">
-            <h3>Ballroom Events</h3>
-            <button class="learn-more">Learn More</button>
-          </div>
-        </section>
-        <section class="card estates-card">
-          <div class="card-image"></div>
-          <div class="card-body">
-            <h3>Country Estates</h3>
-            <button class="learn-more">Learn More</button>
-          </div>
-        </section>
-        <section class="card parties-card">
-          <div class="card-image"></div>
-          <div class="card-body">
-            <h3>Garden Parties</h3>
-            <button class="learn-more">Learn More</button>
-          </div>
-        </section>
-        <section class="card fashions-card">
-          <div class="card-image"></div>
-          <div class="card-body">
-            <h3>Regency Fashions</h3>
-            <button class="learn-more">Learn More</button>
-          </div>
-        </section>
-        <section class="card books-card">
-          <div class="card-image"></div>
-          <div class="card-body">
-            <h3>Jane Austen Books</h3>
-            <button class="learn-more">Learn More</button>
-          </div>
-        </section>
-        <section class="card tea-card">
-          <div class="card-image"></div>
-          <div class="card-body">
-            <h3>Tea & Etiquette</h3>
-            <button class="learn-more">Learn More</button>
-          </div>
-        </section>
-      </article>
-      <article class="sidebar">
-        <section class="news"></section>
-        <section class="posts"></section>
-        <section class="follow"></section>
+        <div class="cards-and-sidebar">
+          <section class="cards">
+            <div class="card events-card">
+              <div class="card-image">
+                <img
+                  src="/assets/dancing.png"
+                  alt="Couple dancing in ballroom"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Ballroom Events</h3>
+                <button class="learn-more">Learn More</button>
+              </div>
+            </div>
+            <div class="card estates-card">
+              <div class="card-image">
+                <img
+                  src="/assets/estate.png"
+                  alt="Ashford Hall estate in golden sunlight"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Country Estates</h3>
+                <button class="learn-more">Learn More</button>
+              </div>
+            </div>
+            <div class="card parties-card">
+              <div class="card-image">
+                <img
+                  src="/assets/garden-party.png"
+                  alt="Elegant garden party with tents and flowers"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Garden Parties</h3>
+                <button class="learn-more">Learn More</button>
+              </div>
+            </div>
+            <div class="card fashions-card">
+              <div class="card-image">
+                <img
+                  src="/assets/dresses.png"
+                  alt="Regency-style dressing room"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Regency Fashions</h3>
+                <button class="learn-more">Learn More</button>
+              </div>
+            </div>
+            <div class="card books-card">
+              <div class="card-image">
+                <img
+                  src="/assets/books.png"
+                  alt="Reading nook with vintage books"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Jane Austen Books</h3>
+                <button class="learn-more">Learn More</button>
+              </div>
+            </div>
+            <div class="card tea-card">
+              <div class="card-image">
+                <img
+                  src="/assets/tea.png"
+                  alt="Afternoon tea by garden window"
+                />
+              </div>
+              <div class="card-body">
+                <h3>Tea & Etiquette</h3>
+                <button class="learn-more">Learn More</button>
+              </div>
+            </div>
+          </section>
+          <aside>
+            <div class="news sidebar-section">
+              <h4>Latest News</h4>
+              <ul class="news-links">
+                <li><a href="#">Exciting Updates!</a></li>
+                <li><a href="#">Upcoming Events</a></li>
+              </ul>
+            </div>
+            <div class="posts sidebar-section">
+              <h4>Popular Posts</h4>
+              <ul class="posts-links">
+                <li><a href="#">Top 10 Austen Quotes</a></li>
+                <li><a href="#">Period Acting Tips</a></li>
+              </ul>
+            </div>
+          </aside>
+        </div>
       </article>
     </main>
     <footer>
